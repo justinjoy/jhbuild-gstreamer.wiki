@@ -2,6 +2,26 @@
 
 ## How can I build with my own local git?
 
+It's little bit troublesome. The only way to work with your own local modifications is to set your own rc file.
+However, here's tricky method for you!
+
+    $ mkdir -p ~/.config
+    $ cat gstreamer.jhbuild >> jhbuildrc 
+
+Now, you have your local rc file, then modify it to make jhbuild recognize your local git location.
+
+    $ vi ~/.config/jhbuildrc
+
+Or, 
+
+    $ emacs ~/.config/jhbuildrc
+
+Add your repository information there
+
+    repos['gstreamer'] = 'file:///path/for/gstreamer/'    
+
+*Note* The repository path should be indicate a parent directory for all of gstreamer modules.
+
 ## My jhbuild seems not to recognize repository.
 
 If you see error message, your jhbuild is outdated.
