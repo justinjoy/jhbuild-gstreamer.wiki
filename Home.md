@@ -20,10 +20,20 @@ Add your repository information there
 
     repos['gstreamer'] = 'file:///path/for/gstreamer/'    
 
-*Note* The repository path should be indicate a parent directory for all of gstreamer modules.
+Edit base path
+
+    _basepath = os.path.dirname('/pah/for/your/jhbuild-gstreamer/.')
+
+Run jhbuild with jhbuild, not jg
+
+    $ jhbuild -f ~/.config/jhbuildrc build [module]
+
+*Note* The repository path should indicate a parent directory for all of gstreamer modules.
+
 
 One more thing!
 Jhbuild will clone or update from your path, so you shouldn't forget to commit before trying to compile.
+
 
 ## My jhbuild seems not to recognize repository.
 
