@@ -22,6 +22,9 @@ Add your repository information there
 
 *Note* The repository path should be indicate a parent directory for all of gstreamer modules.
 
+One more thing!
+Jhbuild will clone or update from your path, so you shouldn't forget to commit before trying to compile.
+
 ## My jhbuild seems not to recognize repository.
 
 If you see error message, your jhbuild is outdated.
